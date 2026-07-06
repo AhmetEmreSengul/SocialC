@@ -1,0 +1,5 @@
+bin
+migrations
+*.db
+*.sqlite
+obj
